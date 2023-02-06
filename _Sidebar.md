@@ -1,1 +1,0 @@
-https://github.com/Nattanachai-TUNG/Nattanachai.wiki.git
